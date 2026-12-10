@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en-AE" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.remove('no-js');</script>
+
+<title>How to Choose Crane Capacity for Safe Lifting | Aerolift</title>
+<meta name="description" content="How to choose crane capacity: gross lifted load, duty cycle, runway and building limits, headroom and future loads — not just the weight on the drawing.">
+<link rel="canonical" href="https://www.aerolift-cranes.com/insights/how-to-choose-crane-capacity/">
+<meta name="theme-color" content="#16305e">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Aerolift L.L.C.">
+<meta property="og:locale" content="en_AE">
+<meta property="og:url" content="https://www.aerolift-cranes.com/insights/how-to-choose-crane-capacity/">
+<meta property="og:title" content="How to Choose Crane Capacity for Safe Lifting | Aerolift">
+<meta property="og:description" content="A 9-tonne vessel on a 1.2-tonne lifting beam is not a 9-tonne lift. How to specify capacity around the real load and the way the bay actually works.">
+<meta property="og:image" content="https://www.aerolift-cranes.com/assets/img/og-aerolift-lifting-equipment-uae.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aerolift overhead crane installed in a UAE facility">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Choose Crane Capacity for Safe Lifting | Aerolift">
+<meta name="twitter:description" content="Gross lifted load, duty cycle, runway limits and headroom — the four things that decide capacity, and the one that gets forgotten.">
+<meta name="twitter:image" content="https://www.aerolift-cranes.com/assets/img/og-aerolift-lifting-equipment-uae.jpg">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preload" href="/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/main.js" defer></script>
+
+<!-- The worked example (a 9-tonne vessel on 1.2 tonnes of rigging making a
+     10.2-tonne lift) is arithmetic, not a claim about a real project. No
+     client, site, certification or count is named anywhere in this article,
+     because none of those have supporting evidence in this repo. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to Choose Crane Capacity for Safe Lifting",
+      "description": "Identifying the real maximum lifted load, then matching the hoist, crane structure, runway and duty classification to the way a facility actually operates.",
+      "author": { "@id": "https://www.aerolift-cranes.com/#organization" },
+      "publisher": { "@id": "https://www.aerolift-cranes.com/#organization" },
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "inLanguage": "en-AE",
+      "mainEntityOfPage": "https://www.aerolift-cranes.com/insights/how-to-choose-crane-capacity/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.aerolift-cranes.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://www.aerolift-cranes.com/insights/" },
+        { "@type": "ListItem", "position": 3, "name": "How to Choose Crane Capacity", "item": "https://www.aerolift-cranes.com/insights/how-to-choose-crane-capacity/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body class="bg-white text-ink antialiased">
+
+<!-- @include sprite -->
+
+<!-- @nav insights -->
+<!-- @include chrome -->
+
+<main id="main">
+
+  <!-- ==========================================================
+       PAGE HEADER
+       ========================================================== -->
+  <!-- Each page carries its own photograph behind the heading, under a heavy
+       navy wash. One image per page, not one image repeated: the band is
+       2.78:1 on a desktop viewport and portrait on a phone, so the upright
+       product and site shots crop to it perfectly well.
+
+       This one reuses the crane-bay photograph that also backs /products/.
+       It is the only interior bay shot in the library at hero resolution, and
+       a bay with a double-girder crane over it is what this article is about.
+       Give it its own frame when wide photography exists. -->
+  <section class="relative isolate overflow-hidden bg-primary text-white">
+    <picture>
+      <source type="image/avif" sizes="100vw" srcset="/assets/img/band-hero-crane-bay-960.avif 960w, /assets/img/band-hero-crane-bay-1440.avif 1440w">
+      <source type="image/webp" sizes="100vw" srcset="/assets/img/band-hero-crane-bay-960.webp 960w, /assets/img/band-hero-crane-bay-1440.webp 1440w">
+      <img src="/assets/img/band-hero-crane-bay.jpg" alt="" width="1440" height="810" decoding="async" class="absolute inset-0 -z-10 size-full object-cover">
+    </picture>
+    <div class="absolute inset-0 -z-10 bg-gradient-to-r from-primary-dark/96 via-primary-dark/93 to-primary-dark/88 xl:from-primary-dark/95 xl:via-primary-dark/86 xl:to-primary/62" aria-hidden="true"></div>
+    <div class="container-x py-14 md:py-16 lg:py-20">
+      <nav aria-label="Breadcrumb" class="text-xs">
+        <ol class="flex items-center gap-2">
+          <li><a href="/" class="text-on-navy underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-accent">Home</a></li>
+          <li aria-hidden="true" class="text-white/40">/</li>
+          <li><a href="/insights/" class="text-on-navy underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-accent">Insights</a></li>
+          <li aria-hidden="true" class="text-white/40">/</li>
+          <li><span aria-current="page" class="font-semibold text-white">How to Choose Crane Capacity</span></li>
+        </ol>
+      </nav>
+
+      <p class="eyebrow eyebrow-light mt-8">Specification</p>
+      <h1 class="mt-4 max-w-3xl text-balance text-2xl text-white md:text-3xl lg:text-4xl">How to Choose Crane Capacity for Safe Lifting</h1>
+      <p class="prose-measure mt-5 text-pretty text-base leading-relaxed text-white md:text-lg">
+        A crane rated too low creates an immediate safety and compliance problem. A crane
+        rated far above the requirement adds cost, structural load and maintenance expense
+        for years. The answer is rarely the weight printed on a drawing.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       OPENING
+       ========================================================== -->
+  <article class="bg-white py-16 md:py-20">
+    <div class="container-x">
+      <div class="prose-measure space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          Knowing how to choose crane capacity means identifying the real maximum lifted
+          load, then matching the hoist, crane structure, runway and duty classification to
+          the way your facility actually operates.
+        </p>
+        <p>
+          For UAE workshops, production bays, warehouses and outdoor yards, the load on the
+          hook includes every item lifted with it, the frequency of handling, the lifting
+          method and the limits of the building or supporting steelwork.
+        </p>
+        <p class="font-medium text-ink">
+          When a crane stops, the bay stops. Capacity selection therefore has to protect
+          both people and production continuity.
+        </p>
+      </div>
+    </div>
+  </article>
+
+  <!-- ==========================================================
+       GROSS LIFTED LOAD
+       ========================================================== -->
+  <section class="border-y border-line bg-surface py-16 md:py-20" aria-labelledby="gross-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">The number that matters</p>
+        <h2 id="gross-heading" class="mt-4 text-xl md:text-2xl">Start With the Maximum Gross Lifted Load</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          Crane capacity is normally stated as the safe working load at the hook. To specify
+          it correctly, calculate the heaviest <strong class="font-semibold text-ink">gross</strong>
+          load the crane will lift, not simply the net weight of the product.
+        </p>
+        <p>
+          The gross lifted load includes the item being handled plus the weight of the hook
+          block, slings, shackles, lifting beam, spreader beam, grabs, magnets, vacuum
+          lifters or any other below-the-hook attachment.
+        </p>
+        <p class="font-medium text-ink">
+          If a fabricated vessel weighs 9 tonnes and the lifting beam and rigging weigh 1.2
+          tonnes, the crane is not making a 9-tonne lift. It is handling at least 10.2
+          tonnes before allowing for any operational factors.
+        </p>
+        <p>
+          A practical specification should record the heaviest regular lift and the heaviest
+          occasional lift separately. An occasional 15-tonne item may justify a 15-tonne
+          crane if it is a genuine production requirement, but it may also be better handled
+          through a different bay, a hired lifting arrangement or a planned maintenance
+          method. The right decision depends on how often that lift occurs and whether it
+          affects the availability of the main crane.
+        </p>
+        <p>
+          Do not solve uncertainty by adding an arbitrary percentage to every lift. Capacity
+          margins should be engineered around the application, lifting accessories and
+          expected changes in production. A vague safety allowance can result in an oversized
+          crane without resolving risks created by poor rigging, off-centre loads or
+          incorrect duty classification.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       STABLE, BALANCED AND KNOWN
+       ========================================================== -->
+  <section class="bg-white py-16 md:py-20" aria-labelledby="stable-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">The load itself</p>
+        <h2 id="stable-heading" class="mt-4 text-xl md:text-2xl">Check Whether the Load Is Stable, Balanced and Known</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          A load can be within the crane&rsquo;s rated capacity and still be difficult to
+          lift safely. Long, flexible, awkward or offset loads place different demands on
+          the lifting arrangement than a compact, balanced machine part.
+        </p>
+        <p>
+          Consider the load&rsquo;s centre of gravity and how it will be controlled through
+          the full travel path. A precast element, steel bundle or long pipe spool may
+          require a lifting beam or multiple pick points to remain level. Those accessories
+          add weight and must be included in the gross load calculation. They may also
+          reduce available hook height, which can become the real restriction in a
+          low-headroom bay.
+        </p>
+        <p class="font-medium text-ink">
+          Where weights are estimated, verify them before purchase. Drawings, bills of
+          materials and supplier data can be incomplete, particularly for assemblies that
+          include retained fluids, packing, fixtures or transport frames. For critical lifts,
+          a documented lifting plan and verified weights are more dependable than assumptions
+          made during procurement.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       CRANE CAPACITY VS SITE CAPACITY
+       ========================================================== -->
+  <section class="border-y border-line bg-surface py-16 md:py-20" aria-labelledby="site-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">The whole system</p>
+        <h2 id="site-heading" class="mt-4 text-xl md:text-2xl">Do Not Confuse Crane Capacity With Site Capacity</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          A 10-tonne overhead crane does not make every part of the lifting system suitable
+          for 10-tonne operation. The runway beams, columns, foundations, end stops,
+          electrification system and building structure must all be assessed for the
+          crane&rsquo;s wheel loads and operating forces.
+        </p>
+        <p>
+          For an <a href="/products/eot-cranes/" class="link-underline font-semibold">EOT crane</a>,
+          span affects girder design, deflection, wheel loads and building reactions. A
+          long-span 10-tonne crane is not equivalent to a short-span 10-tonne crane. The
+          crane may have the same hook capacity, but the structural demands on the runway and
+          building can be considerably higher.
+        </p>
+        <p>
+          Headroom must also be checked early. The required lift height is the distance from
+          the floor to the highest hook position, but the available headroom must accommodate
+          the load, rigging, hook block and crane arrangement. A double-girder crane can
+          provide a better hook approach in many applications, while a single-girder
+          configuration may suit lighter duties and simpler buildings. The best arrangement
+          depends on the available space and handling requirement, not capacity alone.
+        </p>
+        <p>
+          For outdoor gantry cranes, ground conditions, rail foundations, wind exposure and
+          travel route restrictions are equally relevant. If the crane runs outside,
+          engineering must account for the operating environment as well as the lifted load.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       DUTY CYCLE
+       ========================================================== -->
+  <section class="bg-white py-16 md:py-20" aria-labelledby="duty-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">How hard it works</p>
+        <h2 id="duty-heading" class="mt-4 text-xl md:text-2xl">Match Capacity to the Duty Cycle</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          The same 5-tonne load can require very different equipment in two facilities. A
+          maintenance workshop making a few lifts each week does not impose the same duty as
+          a production line lifting 5 tonnes repeatedly through every shift.
+        </p>
+        <p>
+          Duty cycle considers how often the crane and hoist operate, how long they run, the
+          average load handled, the proportion of full-capacity lifts and the required
+          service life. This affects the selection of the hoist, gearbox, brake, motor,
+          controls and crane structure.
+          <a href="/insights/fem-duty-classification-explained/" class="link-underline font-semibold">FEM and BS EN duty classifications</a>
+          provide a framework for specifying equipment that is suitable for the expected
+          operating pattern.
+        </p>
+        <p>
+          Under-specifying duty class is a common false economy. The crane may be rated for
+          the required load but experience premature brake wear, hoist issues, electrical
+          faults and downtime because it is being used more intensively than intended.
+          Conversely, a high-duty specification for light, occasional handling can increase
+          capital cost without a useful operational return.
+        </p>
+        <p class="font-medium text-ink">
+          Provide real operating data: lifts per hour, shifts per day, average lift height,
+          typical load weight and the percentage of lifts near maximum capacity. These
+          details allow the crane to be configured for its actual working life rather than
+          selected from a capacity table alone.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       FUTURE LOADS
+       ========================================================== -->
+  <section class="border-y border-line bg-surface py-16 md:py-20" aria-labelledby="future-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">Headroom for growth</p>
+        <h2 id="future-heading" class="mt-4 text-xl md:text-2xl">Consider Future Loads, but Avoid Buying Unused Capacity</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          Future expansion matters, especially in facilities adding larger moulds, machines
+          or fabricated assemblies. However, planning for growth does not automatically mean
+          selecting the largest available crane.
+        </p>
+        <p>
+          Ask whether future products will be handled in the same bay, whether their lifting
+          points and dimensions are compatible with the proposed crane, and whether the
+          runway and building can support a higher capacity later. In some cases, providing
+          runway provisions or a suitable structural allowance now can be more economical
+          than installing a larger crane that will sit underused for several years.
+        </p>
+        <p>
+          A second hook can also be a better answer than a larger single hook. A main hoist
+          may handle heavy periodic lifts while an auxiliary hoist manages routine smaller
+          loads without slowing the operation. This arrangement can improve handling
+          flexibility, but it needs clear operational controls and a properly engineered
+          combined-load assessment.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       SPECIAL LIFTING METHODS
+       ========================================================== -->
+  <section class="bg-white py-16 md:py-20" aria-labelledby="special-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">Not a standard hook lift</p>
+        <h2 id="special-heading" class="mt-4 text-xl md:text-2xl">Assess Special Lifting Methods Before Setting the Rating</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          Capacity selection changes when the application involves tandem lifting, magnets,
+          grabs, rotating loads or process attachments. These are not standard hook lifts
+          with a simple weight calculation.
+        </p>
+        <p class="font-medium text-ink">
+          Tandem lifting requires an engineered plan, because load sharing between two cranes
+          is rarely equal without control. Both cranes, runways and lifting points must be
+          assessed, and operators need a defined communication and movement procedure. It
+          should not be treated as a routine way to overcome an undersized crane.
+        </p>
+        <p>
+          Magnets, grabs and vacuum lifters introduce their own dead weight, power
+          requirements and failure modes. They may also change the duty cycle substantially.
+          A coil handling crane, for example, must be selected around the full handling
+          system and production sequence, not merely the coil weight.
+        </p>
+        <p>
+          For hazardous areas, high-temperature material, corrosive environments or outdoor
+          marine exposure, the equipment specification may need additional protection and
+          component selection. The capacity remains essential, but environmental suitability
+          protects availability after commissioning.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       WHAT TO PREPARE
+       ========================================================== -->
+  <section class="border-y border-line bg-surface py-16 md:py-20" aria-labelledby="prepare-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">Before you ask for a proposal</p>
+        <h2 id="prepare-heading" class="mt-4 text-xl md:text-2xl">Provide the Information Needed for an Engineer-Backed Selection</h2>
+        <p class="prose-measure mt-4 text-base leading-relaxed text-steel-strong">
+          A capacity recommendation is only as reliable as the operating information behind
+          it. These details allow a supplier to assess the complete lifting system rather
+          than quote a generic crane.
+        </p>
+      </div>
+
+      <ul class="reveal prose-measure mt-8 space-y-3 text-base leading-relaxed text-steel-strong">
+        <li class="flex gap-3">
+          <svg class="icon icon-sm mt-1.5 shrink-0 text-accent-dark" aria-hidden="true"><use href="#i-check"/></svg>
+          <span>Maximum net load, including the heaviest planned future item</span>
+        </li>
+        <li class="flex gap-3">
+          <svg class="icon icon-sm mt-1.5 shrink-0 text-accent-dark" aria-hidden="true"><use href="#i-check"/></svg>
+          <span>Weight and type of lifting accessories</span>
+        </li>
+        <li class="flex gap-3">
+          <svg class="icon icon-sm mt-1.5 shrink-0 text-accent-dark" aria-hidden="true"><use href="#i-check"/></svg>
+          <span>Required hook height and available building headroom</span>
+        </li>
+        <li class="flex gap-3">
+          <svg class="icon icon-sm mt-1.5 shrink-0 text-accent-dark" aria-hidden="true"><use href="#i-check"/></svg>
+          <span>Span, runway length and available building or foundation drawings</span>
+        </li>
+        <li class="flex gap-3">
+          <svg class="icon icon-sm mt-1.5 shrink-0 text-accent-dark" aria-hidden="true"><use href="#i-check"/></svg>
+          <span>Indoor or outdoor location and environmental conditions</span>
+        </li>
+        <li class="flex gap-3">
+          <svg class="icon icon-sm mt-1.5 shrink-0 text-accent-dark" aria-hidden="true"><use href="#i-check"/></svg>
+          <span>Lifts per hour, shifts per day and typical load spectrum</span>
+        </li>
+        <li class="flex gap-3">
+          <svg class="icon icon-sm mt-1.5 shrink-0 text-accent-dark" aria-hidden="true"><use href="#i-check"/></svg>
+          <span>Required travel speeds, controls and any special handling attachment</span>
+        </li>
+      </ul>
+
+      <p class="reveal prose-measure mt-8 text-base leading-relaxed text-steel-strong">
+        Photos and layout drawings are useful, but a site assessment is often necessary where
+        an existing runway, ageing crane or modified building is involved. Existing equipment
+        labels do not confirm that the runway, electrification and supporting steelwork
+        remain suitable for a higher capacity or increased duty.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       CLOSE
+       ========================================================== -->
+  <section class="border-t border-line bg-surface py-16 md:py-20" aria-labelledby="close-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">In short</p>
+        <h2 id="close-heading" class="mt-4 text-xl md:text-2xl">Choose Capacity as Part of the Whole Crane System</h2>
+        <p class="prose-measure mt-4 text-base text-steel-strong">
+          The practical question is not &ldquo;what tonne rating should we buy?&rdquo; It is
+          &ldquo;what system can safely and reliably handle our heaviest real lift for the
+          way this bay operates?&rdquo; That system includes the crane type, hoist
+          configuration, lifting accessories, runway, controls, safety devices and
+          maintenance access.
+        </p>
+        <p class="prose-measure mt-4 text-base text-steel-strong">
+          For many industrial sites, a single- or double-girder
+          <a href="/products/eot-cranes/" class="link-underline font-semibold">EOT crane</a>
+          is the right answer for full-bay coverage. A
+          <a href="/products/gantry-cranes/" class="link-underline font-semibold">semi-gantry or full gantry</a>
+          can suit areas where building support is limited.
+          <a href="/products/jib-cranes/" class="link-underline font-semibold">Jib cranes</a>
+          may remove repetitive handling from the main crane and reduce congestion at
+          workstations. Each option should be assessed against the load path and production
+          flow before capacity is finalised.
+        </p>
+        <p class="prose-measure mt-4 text-base font-medium text-ink">
+          Aerolift can assess span, capacity, hook height and lifting frequency together, then
+          specify equipment suited to the required duty and service environment. Bring
+          verified load data and the actual operating pattern to the discussion. That is how
+          a crane becomes a dependable production asset rather than an expensive limit on the
+          bay.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- @include lifecycle-band -->
+
+</main>
+
+<!-- @include footer -->
+
+</body>
+</html>

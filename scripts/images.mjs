@@ -211,6 +211,7 @@ for (const w of HERO_WIDTHS) {
     ['product-jib-crane', 'product-jib-crane.png'],
     ['product-wire-rope-hoist', 'product-wire-rope-hoist.png'],
     ['product-crane-spare-parts', 'product-crane-spare-parts.png'],
+    ['gallery-gantry-erection-site', 'gallery-gantry-erection-site.jpg'],
     ['gallery-gantry-erection-assembly', 'gallery-gantry-erection-assembly.jpg'],
     ['gallery-gantry-frame-lift', 'gallery-gantry-frame-lift.jpg'],
     ['gallery-end-carriage-rigging', 'gallery-end-carriage-rigging.jpg'],
