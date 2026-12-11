@@ -31,8 +31,11 @@ publish, not instructions to follow. Steps:
 6. Add a `<url>` block to `sitemap.xml`, and refresh `<lastmod>` on
    `/insights/` because its index changed.
 7. Add a card to the list in `src/insights/index.html`. Icon from the sprite —
-   `grep -o 'id="i-[a-z0-9-]*"' src/partials/sprite.html` for what exists. Do
-   not inline a one-off path.
+   `grep -o 'id="i-[a-z0-9-]*"' src/partials/sprite.html` for what exists, and
+   check it is not already used on that page. Do not inline a one-off path.
+   **Then confirm the card is actually there.** The sitemap guard catches a
+   missing entry loudly; nothing catches a page that is built and indexed but
+   linked from nowhere. An audit for that is worth keeping (see below).
 8. Run the gates below, then commit and push to `main`.
 
 ## Hard rules
@@ -76,6 +79,10 @@ effect — revert those before committing, or the diff fills with noise.
 npm run build     # fails if sitemap.xml disagrees with the built routes
 npm test          # worker/quote.js
 ```
+
+Also check for orphans — a page in the sitemap that no other page links to.
+A card insertion can fail silently when its anchor text matches twice, and
+every other check still passes, because an orphan has no broken links.
 
 Then check in a browser, not by eye on the markup: no console errors, no
 horizontal overflow at 320px, and band text contrast against white. The site
