@@ -48,9 +48,10 @@
 <link rel="stylesheet" href="/css/style.css">
 <script src="/js/main.js" defer></script>
 
-<!-- Structured data. Al Quoz is a district, so it belongs in addressLocality
-     with Dubai as addressRegion. It was previously in streetAddress, which
-     asserted a street address the business has never published.
+<!-- Structured data. Dubai Investment Park is a district, so it belongs in
+     addressLocality with Dubai as addressRegion. It was previously in
+     streetAddress, which asserted a street address the business has never
+     published.
 
      TODO: add streetAddress, postalCode, geo coordinates, and sameAs (LinkedIn /
      Google Business Profile) once supplied. Do not guess them — a wrong address
@@ -74,7 +75,7 @@
       "telephone": "+971557029550",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Al Quoz",
+        "addressLocality": "Dubai Investment Park",
         "addressRegion": "Dubai",
         "addressCountry": "AE"
       },
@@ -117,7 +118,7 @@
       "description": "Supplier, installer and maintainer of EOT cranes, gantry cranes, jib cranes and wire rope hoists across the United Arab Emirates.",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Al Quoz",
+        "addressLocality": "Dubai Investment Park",
         "addressRegion": "Dubai",
         "addressCountry": "AE"
       },
@@ -896,10 +897,16 @@
               </dt>
               <dd class="mt-1 text-base text-on-navy">United Arab Emirates — nationwide</dd>
             </div>
-            <!-- The locality (Al Quoz, Dubai) is confirmed and already in the
-                 LocalBusiness schema. Still missing for a full address block and
-                 a map embed: building, unit and street. Do not guess them —
-                 a wrong address is worse than no address for local search. -->
+            <!-- The locality (Dubai Investment Park, Dubai) is confirmed and
+                 already in the LocalBusiness schema. Still missing for a full
+                 address block and a map embed: building, unit and street. Do
+                 not guess them — a wrong address is worse than no address for
+                 local search.
+
+                 This locality is asserted in three places: here, the
+                 Organization schema and the LocalBusiness schema on this page,
+                 and the visible line on /contact/. They have to move together
+                 or the structured data contradicts the page. -->
           </dl>
           <div class="stripe-rule mt-8" aria-hidden="true"></div>
           <p class="mt-6 text-sm text-on-navy">
