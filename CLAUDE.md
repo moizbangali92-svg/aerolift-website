@@ -105,9 +105,9 @@ The sitemap guard, by contrast, fails loudly and on purpose. Leave it that way.
 ## Open, not blocked on code
 
 - The quote form cannot send: `POST /api/quote` is deployed but has no
-  MailChannels key, so it returns 503 and visitors fall back to mailto. The
-  domain's SPF is broken and there is no DKIM; fix those first or notifications
-  land in spam. Full setup in `DEPLOY.md`.
+  MailChannels key, so it returns 503 and visitors fall back to mailto. SPF is
+  correct as of 2026-12-15, but DKIM is still not enabled; enable it first or
+  notifications land in spam. Full setup in `DEPLOY.md`.
 - `og:image` is a placeholder crop, not a designed 1200×630 export.
 - `clients-trust-band.html` and `team-band.html` exist but are included on no
   page, waiting on real logos and photos under the no-invented-proof rule.

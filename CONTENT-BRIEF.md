@@ -130,7 +130,7 @@ not started.
 | Item | Status |
 |---|---|
 | **Quote form endpoint** | No backend by decision. The dead Formspree id is removed; the form now opens a pre-filled email in the visitor's own mail client. Enquiries are no longer lost, but anyone without a configured mail client cannot submit. A working Formspree id restores a real backend in two minutes — see `src/partials/quote-form.html`. |
-| **SPF records** | Broken three ways, and the surviving record hard-fails your own mail. Full diagnosis and the exact replacement record are in `DEPLOY.md`. DKIM and DMARC are absent too. |
+| **Email authentication** | SPF was broken and has since been fixed — one correct Microsoft 365 record as of 2026-12-15. DMARC is published at `p=none` (reporting only). **DKIM is still not enabled**: the `selector1`/`selector2._domainkey` records do not exist, so outbound mail aligns on SPF alone and fails once forwarded. See `DEPLOY.md`. |
 | **Catalogue PDF** | Still prints the old phone number `+971 52 865 1180`. Needs reissuing. |
 | **Full street address** | Blocks completing `LocalBusiness` schema, a map embed, and the Google Business Profile. |
 | **Client logos + signed-off testimonial** | Blocks restoring `src/partials/clients-trust-band.html`. |

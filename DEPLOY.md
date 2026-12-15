@@ -77,66 +77,59 @@ apex rules in `_redirects` start applying. Set www as the primary domain.
 **Vercel** — reads neither file. Port them to `vercel.json` as `headers` and
 `redirects` blocks.
 
-## Email is not part of this — but it is broken
+## Email is not part of this — SPF is fixed, DKIM is not
 
 The `MX`, SPF/`TXT` and verification records are independent of the website, and
-no website change can affect them. Recording the diagnosis here because it is
-the same DNS zone and the same dashboard.
+no website change can affect them. Recording the state here because it is the
+same DNS zone and the same dashboard.
 
 Mail runs on **Microsoft 365** (`aeroliftcranes-com02b.mail.protection.outlook.com`).
 
 ### What is published today
 
-```
-v=spf1 include:dc-8e814c8572._spfm.aerolift-cranes.com ~all
-v=spf1 include:secureserver.net -all
-```
-
-Three separate faults, in increasing order of severity:
-
-1. **Two SPF records.** RFC 7208 §4.5 requires receivers to treat that as a
-   permerror. A domain may publish exactly one.
-2. **The first record's include does not resolve.** `dc-8e814c8572._spfm…`
-   returns NXDOMAIN — it is GoDaddy's SPF-merge helper and it is gone. A
-   dangling include is a permerror on its own.
-3. **Neither record authorises the mail platform.** `secureserver.net` expands
-   to GoDaddy's servers. The mail comes from Microsoft 365. So deleting the
-   broken record and keeping the "valid" one would leave `-all` hard-failing
-   Aerolift's own mail — worse than the current state, not better.
-
-There is also **no DMARC record** and **no DKIM** on the standard M365 selectors
-(`selector1`/`selector2._domainkey`). SPF and DKIM are both absent as passing
-signals, which explains spam placement better than the SPF fault alone.
-
-### The replacement
-
-Delete **both** TXT records above and publish exactly one:
+Read from DNS on 2026-12-15:
 
 ```
-v=spf1 include:spf.protection.outlook.com ~all
+aerolift-cranes.com  TXT  v=spf1 include:spf.protection.outlook.com ~all
+aerolift-cranes.com  TXT  NETORGFT18709206.onmicrosoft.com
+aerolift-cranes.com  TXT  google-site-verification=76wNgApfzDmSY3xKO3P5mpKZppdr8fW9glv3XzIQbXY
+aerolift-cranes.com  MX   0 aeroliftcranes-com02b.mail.protection.outlook.com
+_dmarc               TXT  v=DMARC1; p=none; rua=mailto:c6dc07372ccc416a89d70d63a052c56d@dmarc-reports.cloudflare.net
 ```
 
-`spf.protection.outlook.com` resolves to Microsoft's ip4/ip6 ranges with no
-nested includes — one DNS lookup, against a limit of ten.
+**SPF is correct. Do not change it.** One record, as RFC 7208 §4.5 requires.
+The single include resolves to Microsoft's ip4/ip6 ranges with no nested
+includes — one DNS lookup against a limit of ten. `~all` (softfail) is
+Microsoft's own recommendation and the right setting while DKIM is missing.
 
-**`~all` (softfail), not `-all`, to begin with.** SPF has been failing for long
-enough that a forgotten legitimate sender is likely; softfail marks those rather
-than rejecting them. Tighten to `-all` once a couple of weeks of DMARC reports
-show nothing unexpected sending.
+An earlier version of this file described two conflicting SPF records, a
+dangling GoDaddy `dc-8e814c8572._spfm…` include, and a `secureserver.net`
+record whose `-all` hard-failed the domain's own Microsoft 365 mail. That was
+accurate when written. The zone has since been corrected to exactly the
+replacement this file prescribed. Noted only so a future reader does not go
+hunting for records that no longer exist — and does not "fix" a working one.
 
-Add `include:secureserver.net` **only** if something genuinely still sends from
-GoDaddy infrastructure. It costs two more lookups and authorises a large shared
-range, so it should not be kept out of caution.
+### Still outstanding, in order
 
-### Then, in order
-
-1. **DKIM** — enable it for the domain in the Microsoft 365 admin centre and
-   publish the two `selector1`/`selector2` CNAMEs it gives you. This is the
-   bigger deliverability lever of the two.
-2. **DMARC** — start at `v=DMARC1; p=none; rua=mailto:…` to collect reports
-   without affecting delivery. Only move to `p=quarantine` or `p=reject` once
-   the reports are clean. Publishing an enforcing policy while SPF and DKIM are
-   in this state would actively bounce real mail.
+1. **DKIM — not enabled.** `selector1._domainkey` and `selector2._domainkey`
+   both return NXDOMAIN. Outbound mail is signed only under
+   `NETORGFT18709206.onmicrosoft.com`, so the signature does not align with
+   `aerolift-cranes.com` and DMARC passes on SPF alone — which breaks the
+   moment a message is forwarded, because forwarding rewrites the envelope path
+   but not the `From`. This is now the single biggest deliverability lever.
+   Enable DKIM for the domain in the Microsoft 365 admin centre and publish the
+   two CNAMEs it returns. The `NETORGFT` tenant prefix means the tenant was
+   provisioned through GoDaddy, so the admin portal may be reached through the
+   GoDaddy account rather than a direct Microsoft sign-in.
+2. **DMARC is at `p=none`.** Reports only; it enforces nothing. Leave it there
+   until DKIM has been live long enough for the aggregate reports to come back
+   clean, then move to `p=quarantine`. Publishing an enforcing policy before
+   DKIM aligns would bounce real mail.
+3. **`-all`** — tighten from `~all` only once a couple of weeks of clean DMARC
+   reports confirm nothing legitimate sends from outside Microsoft 365. Add
+   `include:secureserver.net` **only** if something genuinely still sends from
+   GoDaddy infrastructure; it costs two more lookups and authorises a large
+   shared range, so it should not be kept out of caution.
 
 ## The quote form backend
 
@@ -154,12 +147,12 @@ bottom — check their current pricing, it is not the same offer it was.
 
 ### Prerequisite: the domain must authenticate its own mail
 
-Do this **before** wiring the key up, not after. The DNS section above
-documents a domain with two conflicting SPF records, one dangling include, no
-DKIM and no DMARC. Sending quote notifications from `@aerolift-cranes.com`
-while that is true means they arrive unauthenticated, and the mailbox that
-silently files them is the sales inbox. Fix SPF first, then DKIM, then come
-back here.
+Do this **before** wiring the key up, not after. SPF is correct now (see the
+DNS section above), but DKIM is still not enabled, so mail from the domain
+authenticates on SPF alone. Sending quote notifications from
+`@aerolift-cranes.com` while that is true means they arrive weakly
+authenticated, and the mailbox that silently files them is the sales inbox.
+Enable DKIM first, then come back here.
 
 ### Setup
 
@@ -217,9 +210,10 @@ After deploying, submit the form once and confirm:
 1. **The quote form needs its MailChannels setup finished.** The code is in
    place (`worker/quote.js`), but without the API key secret and the DNS
    records it answers 503 and every visitor is pushed to the mailto: fallback.
-   See "The quote form backend" above. **Do the SPF/DKIM work in the section
-   before it first** — sending from an unauthenticated domain is how quote
-   notifications end up in a spam folder nobody checks.
+   See "The quote form backend" above. **Enable DKIM first** (the section
+   before it) — SPF is already correct, but sending from a domain with no
+   aligned DKIM signature is how quote notifications end up in a spam folder
+   nobody checks.
 2. ~~**Favicon** is a placeholder mark, not the client's.~~ Done — it is now
    the logo's first glyph knocked out on a navy tile, generated by
    `npm run images` (`favicon.ico` 16/32/48, `favicon-192.png`,
