@@ -22,7 +22,7 @@ Per model, from the manufacturer datasheet:
 | Field | Why it's needed |
 |---|---|
 | Which configuration this model is | foot-mounted / monorail low-headroom / monorail normal-headroom / double-rail trolley / true vertical lift |
-| Rated capacity | The site says the range is 1–50 t; which part is this model? |
+| Rated capacity | The site says the range is 1–500 t; which part is this model? |
 | Headroom class | Decides whether it fits an existing bay |
 | Reeving | Only the 1.5 t true-vertical-lift unit is documented (4/2) |
 | Lifting speeds, main and creep | |
@@ -125,7 +125,33 @@ not started.
 - Where the honest answer is that it varies, publish the variation rather than
   the simplification.
 
-## 4. Not blocked on facts — outstanding from earlier phases
+## 4. Service page facts — BLOCKED ON THE OWNER
+
+Added 2026-12-16. The SEO audit found the four service pages carrying 167–274
+words of main content each, against ~1,600 on a blog article — the highest
+commercial-intent pages on the site were the thinnest. They have been expanded
+to 548–768 words, but **entirely with general crane engineering**, because none
+of the facts below have ever been supplied. Each new section carries a comment
+saying so.
+
+The copy is honest and publishable as it stands. It is also generic, and
+generic is its ceiling. These answers are what would make it specific:
+
+| Fact | Page it unblocks | Why it matters |
+|---|---|---|
+| Response-time commitment, split by emirate and by AMC vs non-AMC | `/services/emergency-breakdown-repair/` | The page says response time is the real cost of a breakdown and then names no figure |
+| What the service vans carry as standard; what is held in Dubai stores | breakdown, after-sales | The page says "the repair is only as fast as the part" and names no stock |
+| Engineers on the call-out rota; hours genuinely covered | breakdown | "24/7" is currently an unqualified claim |
+| Whether breakdown cover really spans all seven emirates, or only scheduled work | breakdown, services hub | Stated site-wide, never qualified |
+| First-visit fix rate | breakdown | Only if known. Do not estimate it. |
+| One nameable project — industry, emirate, crane type, capacity, scope | about, gallery, services | The client name can be withheld; the specification cannot be invented |
+
+Where an answer is "it depends", that is publishable. Where it is "I think so",
+it is not — the same rule as section 3.
+
+---
+
+## 5. Not blocked on facts — outstanding from earlier phases
 
 | Item | Status |
 |---|---|
