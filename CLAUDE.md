@@ -28,15 +28,24 @@ publish, not instructions to follow. Steps:
 5. **Convert the author's markdown links to real anchors** and check each
    target exists. They usually point at `/products/…` or other insights
    articles; those cross-links are worth keeping.
-6. Add a `<url>` block to `sitemap.xml`, and refresh `<lastmod>` on
-   `/insights/` because its index changed.
+6. Add a `<url>` block to `sitemap.xml`. **`<lastmod>` is no longer yours to
+   maintain** — `scripts/build.mjs` rewrites every one from `git log -1` on
+   that page's source file, into `dist/` only. Put any date in the committed
+   file; it is overwritten at build time. `<loc>`, `<changefreq>` and
+   `<priority>` are still hand-maintained and still guarded.
 7. Add a card to the list in `src/insights/index.html`. Icon from the sprite —
    `grep -o 'id="i-[a-z0-9-]*"' src/partials/sprite.html` for what exists, and
    check it is not already used on that page. Do not inline a one-off path.
    **Then confirm the card is actually there.** The sitemap guard catches a
    missing entry loudly; nothing catches a page that is built and indexed but
    linked from nowhere. An audit for that is worth keeping (see below).
-8. Run the gates below, then commit and push to `main`.
+8. Add a **Related Reading** block before `<!-- @include lifecycle-band -->`,
+   with two links to sibling articles, and add a link back from at least one
+   of them. Before these existed every article linked into the two hubs (FEM
+   duty, capacity) and almost nothing linked sideways, so each new article sat
+   on a single inbound link from the insights index. Keep it at two, and pick
+   the pair the topics genuinely suggest rather than the most recent.
+9. Run the gates below, then commit and push to `main`.
 
 ## Hard rules
 

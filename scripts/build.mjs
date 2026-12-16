@@ -3,6 +3,7 @@
 import { cp, mkdir, rm, readFile, writeFile, stat } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = resolve(root, 'dist');
@@ -123,6 +124,48 @@ for (const [from, to] of FONTS) {
     );
   }
   console.log(`sitemap.xml checked: ${listed.size} URLs match the built routes`);
+
+  // <lastmod> used to be hand-maintained alongside <loc>, and it rotted: a page
+  // could be rewritten and keep a four-month-old date, because nothing failed
+  // when it did. The guard above catches a missing URL loudly; a wrong date is
+  // silent, and a crawler reads it as "nothing to recrawl here".
+  //
+  // So the dates are now derived from git at build time. The committed
+  // sitemap.xml still owns <loc>, <changefreq> and <priority> — only <lastmod>
+  // is rewritten, and only in dist/. `git log -1 --format=%cs` is the commit
+  // date of the last change to that page's source file.
+  //
+  // Fails soft on purpose. A shallow clone may not contain the commit that
+  // last touched a file, and a build host may have no git at all; in both
+  // cases the committed date is kept rather than the build broken.
+  const lastmodOf = (file) => {
+    try {
+      const out = execFileSync('git', ['log', '-1', '--format=%cs', '--', file], {
+        cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'],
+      }).trim();
+      return /^\d{4}-\d{2}-\d{2}$/.test(out) ? out : null;
+    } catch {
+      return null;
+    }
+  };
+
+  let refreshed = 0, kept = 0;
+  const dated = sitemap.replace(
+    /<loc>([^<]+)<\/loc>(\s*)<lastmod>([^<]*)<\/lastmod>/g,
+    (whole, loc, gap, was) => {
+      const route = loc.trim().slice(ORIGIN.length);
+      const file = route === '/' ? 'src/index.html' : `src${route}index.html`;
+      const now = lastmodOf(file);
+      if (!now) { kept++; return whole; }
+      if (now !== was) refreshed++;
+      return `<loc>${loc}</loc>${gap}<lastmod>${now}</lastmod>`;
+    }
+  );
+  await writeFile(p('dist/sitemap.xml'), dated);
+  console.log(
+    `sitemap.xml lastmod: ${refreshed} refreshed from git` +
+    (kept ? `, ${kept} kept (no git date available)` : '')
+  );
 }
 
 console.log('copied static assets -> dist/');
