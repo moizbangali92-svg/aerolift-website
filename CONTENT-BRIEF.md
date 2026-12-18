@@ -163,3 +163,11 @@ it is not — the same rule as section 3.
 | **Team photos, names, roles** | Blocks restoring `src/partials/team-band.html`. |
 | **Google Business Profile** | Likely the single biggest lever on inbound enquiries, and entirely outside this repo. |
 | **Old number purge** | `+971 55 782 0054` is likely still live across UAE directories. Inconsistent NAP suppresses local pack eligibility. |
+| **Authorised brands** | Which hoist or crane manufacturers Aerolift is an authorised dealer or representative for. Blocks naming the principal on the product pages, and blocks the distributor-listing request that is the strongest inbound link available. The MT305–MT525 naming implies an OEM relationship we cannot identify from outside. |
+| **Trade licence number** | Required by Dubai Chambers membership and by several directory submission forms. |
+| **Opening hours** | Required by Google Business Profile; also completes `LocalBusiness.openingHours`. |
+| **Postal address / PO box** | Required by directory forms alongside the street address above. |
+| **Marine and port clients** | Whether Aerolift serves ports, shipyards or vessel operators. Decides whether the marine supplier networks are a relevant listing target or noise. |
+
+The off-site listing targets these unblock, with the submission order and the
+rule about one byte-identical address everywhere, are in `BACKLINKS.md`.
