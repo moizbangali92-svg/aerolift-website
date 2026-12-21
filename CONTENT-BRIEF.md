@@ -149,6 +149,17 @@ generic is its ceiling. These answers are what would make it specific:
 Where an answer is "it depends", that is publishable. Where it is "I think so",
 it is not — the same rule as section 3.
 
+**Update 2026-12-21 — the site now contradicts itself on response time.** The
+owner-supplied article `/insights/choosing-10-ton-wire-rope-hoist/` closes by
+offering "an engineer-backed specification and price within 24 hours". It was
+published as written, because it is the owner's own statement. But it is the
+only response-time commitment anywhere on the site, and the four service pages
+still deliberately make none. One of the two has to move: either 24 hours is a
+real quotation turnaround and belongs on the service pages and the quote form,
+or it comes out of that article. Note it is a *quotation* turnaround, which is
+not the same promise as the breakdown attendance time the first row above asks
+for; both are still unanswered.
+
 ---
 
 ## 5. Not blocked on facts — outstanding from earlier phases

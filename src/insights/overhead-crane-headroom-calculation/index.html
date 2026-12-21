@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en-AE" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.remove('no-js');</script>
+
+<title>Overhead Crane Headroom Calculation | Aerolift</title>
+<meta name="description" content="How to calculate the hook height a bay can actually deliver: lowest obstruction, top clearance, girder depth, hoist headroom and the rigging above the load.">
+<link rel="canonical" href="https://www.aerolift-cranes.com/insights/overhead-crane-headroom-calculation/">
+<meta name="theme-color" content="#16305e">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Aerolift L.L.C.">
+<meta property="og:locale" content="en_AE">
+<meta property="og:url" content="https://www.aerolift-cranes.com/insights/overhead-crane-headroom-calculation/">
+<meta property="og:title" content="Overhead Crane Headroom Calculation | Aerolift">
+<meta property="og:description" content="A crane can have the correct rated capacity and still fail the job if the hook cannot reach the required lifting height.">
+<meta property="og:image" content="https://www.aerolift-cranes.com/assets/img/og-aerolift-lifting-equipment-uae.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aerolift overhead crane installed in a UAE facility">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Overhead Crane Headroom Calculation | Aerolift">
+<meta name="twitter:description" content="A few hundred millimetres above the crane can decide whether a mould, machine or precast element lifts at all. How to calculate it.">
+<meta name="twitter:image" content="https://www.aerolift-cranes.com/assets/img/og-aerolift-lifting-equipment-uae.jpg">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preload" href="/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="/css/style.css">
+<script src="/js/main.js" defer></script>
+
+<!-- Owner-supplied copy, published as written. The worked example is the
+     author's own hypothetical and is labelled as an assumption in the text;
+     it is not a project reference, so the no-invented-proof rule is satisfied
+     by leaving it exactly as supplied. Clearance is referred throughout to the
+     applicable crane design standard rather than a stated figure, so the
+     regulatory rule is not engaged. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Overhead Crane Headroom Calculation Explained",
+      "image": "https://www.aerolift-cranes.com/assets/img/og-aerolift-lifting-equipment-uae.jpg",
+      "description": "How to calculate the hook height an overhead crane can deliver in a given building: the lowest fixed obstruction, top clearance, crane structural depth, hoist headroom, rail elevation and the rigging above the load.",
+      "author": { "@id": "https://www.aerolift-cranes.com/#organization" },
+      "publisher": { "@id": "https://www.aerolift-cranes.com/#organization" },
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "inLanguage": "en-AE",
+      "mainEntityOfPage": "https://www.aerolift-cranes.com/insights/overhead-crane-headroom-calculation/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.aerolift-cranes.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://www.aerolift-cranes.com/insights/" },
+        { "@type": "ListItem", "position": 3, "name": "Headroom Calculation", "item": "https://www.aerolift-cranes.com/insights/overhead-crane-headroom-calculation/" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+
+<body class="bg-white text-ink antialiased">
+
+<!-- @include sprite -->
+
+<!-- @nav insights -->
+<!-- @include chrome -->
+
+<main id="main">
+
+  <!-- ==========================================================
+       PAGE HEADER
+       Band reuses band-product-eot-crane, already on /products/eot-cranes/
+       and /insights/double-girder-crane-for-heavy-loads/. The library was
+       fully assigned before this article; girder depth and trolley
+       arrangement are the subject here, and this shot shows both. Replace
+       when landscape photography is commissioned.
+       ========================================================== -->
+  <section class="relative isolate overflow-hidden bg-primary text-white">
+    <picture>
+      <source type="image/avif" sizes="100vw" srcset="/assets/img/band-product-eot-crane-960.avif 960w">
+      <source type="image/webp" sizes="100vw" srcset="/assets/img/band-product-eot-crane-960.webp 960w">
+      <img src="/assets/img/band-product-eot-crane.jpg" alt="" width="1440" height="1080" decoding="async" class="absolute inset-0 -z-10 size-full object-cover">
+    </picture>
+    <div class="absolute inset-0 -z-10 bg-gradient-to-r from-primary-dark/96 via-primary-dark/93 to-primary-dark/88 xl:from-primary-dark/95 xl:via-primary-dark/86 xl:to-primary/62" aria-hidden="true"></div>
+    <div class="container-x py-14 md:py-16 lg:py-20">
+      <nav aria-label="Breadcrumb" class="text-xs">
+        <ol class="flex items-center gap-2">
+          <li><a href="/" class="text-on-navy underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-accent">Home</a></li>
+          <li aria-hidden="true" class="text-white/40">/</li>
+          <li><a href="/insights/" class="text-on-navy underline decoration-white/30 underline-offset-4 hover:text-white hover:decoration-accent">Insights</a></li>
+          <li aria-hidden="true" class="text-white/40">/</li>
+          <li><span aria-current="page" class="font-semibold text-white">Headroom Calculation</span></li>
+        </ol>
+      </nav>
+
+      <p class="eyebrow eyebrow-light mt-8">Dimensions</p>
+      <h1 class="mt-4 max-w-3xl text-balance text-2xl text-white md:text-3xl lg:text-4xl">Overhead Crane Headroom Calculation Explained</h1>
+      <p class="prose-measure mt-5 text-pretty text-base leading-relaxed text-white md:text-lg">
+        A crane can have the correct rated capacity and still fail the job if the hook cannot
+        reach the required lifting height. A few hundred millimetres above the crane decide
+        whether the load moves at all.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       OPENING
+       ========================================================== -->
+  <article class="bg-white py-16 md:py-20">
+    <div class="container-x">
+      <div class="prose-measure space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          A crane can have the correct rated capacity and still fail the job if the hook
+          cannot reach the required lifting height. That is why overhead crane headroom
+          calculation must be completed before equipment is selected, steelwork is finalised,
+          or a building clearance is accepted. A few hundred millimetres lost above the crane
+          can determine whether a mould, machine component, vehicle body, or precast element
+          can be lifted safely through the bay.
+        </p>
+        <p class="font-medium text-ink">
+          For UAE industrial facilities, the issue is often discovered late: the building has
+          already been erected, ducting and fire services occupy the roof zone, and the
+          specified hoist leaves insufficient hook travel. Correcting it after installation can
+          mean changing runway levels, replacing equipment, relocating services, or accepting a
+          permanent reduction in usable lifting height. The practical approach is to calculate
+          the full vertical envelope early and verify it against the actual site.
+        </p>
+      </div>
+    </div>
+  </article>
+
+  <!-- ==========================================================
+       WHAT HEADROOM MEANS
+       ========================================================== -->
+  <section class="border-y border-line bg-surface py-16 md:py-20" aria-labelledby="meaning-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">Definition</p>
+        <h2 id="meaning-heading" class="mt-4 text-xl md:text-2xl">What Headroom Means on an Overhead Crane</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          In crane specification, headroom is commonly used to describe the vertical space
+          consumed between the runway rail level and the hook in its highest working position.
+          However, it is not a single universal dimension. The figure depends on whether the
+          crane is a single-girder or double-girder EOT crane, the hoist arrangement, hook
+          approach, safe clearances, and the building structure.
+        </p>
+        <p>
+          The operational question is simpler: what is the maximum hook height available above
+          the finished floor, while maintaining the required clearance between the crane, roof
+          steel, services, and other fixed obstructions?
+        </p>
+        <p class="font-medium text-ink">
+          This distinction matters because a supplier may quote a hoist headroom dimension,
+          while the plant engineer needs the complete crane envelope. The hoist dimension alone
+          does not account for girder depth, end carriage geometry, rail height, roof bracing,
+          or a load that projects above the hook.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       THE CALCULATION
+       ========================================================== -->
+  <section class="bg-white py-16 md:py-20" aria-labelledby="calc-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">The arithmetic</p>
+        <h2 id="calc-heading" class="mt-4 text-xl md:text-2xl">The Basic Overhead Crane Headroom Calculation</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          Start with the building dimension from finished floor level to the lowest fixed
+          obstruction within the crane travel path. This may be the underside of a roof truss,
+          purlin, lighting support, duct, cable tray, sprinkler pipe, or monorail. Do not
+          assume the underside of the roof sheet is the controlling level.
+        </p>
+        <p>A practical calculation is:</p>
+      </div>
+
+      <p class="reveal card prose-measure mt-6 p-5 text-base font-medium text-ink md:p-6">
+        Available hook height = floor-to-obstruction height &minus; required top clearance
+        &minus; crane structural depth &minus; hoist headroom &minus; runway rail elevation
+        adjustment
+      </p>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          The exact format changes depending on whether dimensions are taken from the floor,
+          rail top, or underside of steel. The principle does not change: every fixed vertical
+          component between the roof restriction and the hook must be included.
+        </p>
+        <p>For a new building, it is often clearer to work from the required hook height upward:</p>
+      </div>
+
+      <p class="reveal card prose-measure mt-6 p-5 text-base font-medium text-ink md:p-6">
+        Required building clearance = required hook height + hook block allowance + hoist
+        headroom + girder depth + top clearance + roof/service allowance
+      </p>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          The calculation should use manufacturer-certified dimensions for the proposed hoist
+          and crane arrangement. Catalogue sketches are useful at the budgeting stage, but
+          final approval should be based on the selected configuration, capacity, lift,
+          reeving, and duty class.
+        </p>
+      </div>
+
+      <h3 class="reveal prose-measure mt-10 text-lg text-primary">A Worked Example</h3>
+      <div class="reveal prose-measure mt-4 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          Assume a production bay has 8.00&nbsp;m from finished floor level to the underside of
+          its lowest roof member. The process requires a maximum hook height of 6.20&nbsp;m
+          above floor level.
+        </p>
+        <p>
+          The proposed crane arrangement requires 0.15&nbsp;m minimum top clearance,
+          0.55&nbsp;m for the crane girder and trolley envelope, and 0.85&nbsp;m from rail
+          level to the hook saddle in the highest position. The roof zone also contains
+          services that require a further 0.20&nbsp;m protected allowance.
+        </p>
+        <p>
+          The vertical space consumed above the hook is 1.75&nbsp;m. The theoretical hook
+          height is therefore 8.00&nbsp;m minus 1.75&nbsp;m, or 6.25&nbsp;m.
+        </p>
+        <p class="font-medium text-ink">
+          That leaves only 50&nbsp;mm above the stated requirement. In a real project, this
+          would not be an acceptable design margin. Site tolerances, steel deflection, service
+          routing, installation variation, and future maintenance access can all consume that
+          allowance. The engineering response may be a low-headroom hoist, a double-girder
+          arrangement with the hoist running between girders, a raised runway, or a review of
+          the building services layout.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       CRANE TYPE
+       ========================================================== -->
+  <section class="border-y border-line bg-surface py-16 md:py-20" aria-labelledby="type-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">Single, double, low-headroom</p>
+        <h2 id="type-heading" class="mt-4 text-xl md:text-2xl">Why Crane Type Changes the Available Hook Height</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          A
+          <a href="/products/eot-cranes/" class="link-underline font-semibold">single-girder EOT crane</a>
+          is often economical and well suited to many workshop, warehouse, and maintenance
+          applications. Its main limitation is that the hoist generally travels below the
+          bridge girder. This can reduce the maximum hook height where the building is tight.
+        </p>
+        <p>
+          A double-girder EOT crane can provide better hook height in constrained buildings
+          because the trolley and hoist may run between the girders. It also suits higher
+          capacities, longer spans, and heavier duty cycles. That does not automatically make
+          it the right answer. Double-girder cranes involve different runway loads, structural
+          requirements, investment cost, and maintenance access considerations.
+        </p>
+        <p class="font-medium text-ink">
+          Low-headroom
+          <a href="/products/hoists/" class="link-underline font-semibold">wire rope hoists</a>
+          are another option, but they must be assessed as part of the full crane assembly. A
+          compact hoist body does not solve a headroom problem if the bridge design, rail
+          position, or roof services remain the governing restriction.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       THE LIFTED LOAD
+       ========================================================== -->
+  <section class="bg-white py-16 md:py-20" aria-labelledby="load-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">Above the hook</p>
+        <h2 id="load-heading" class="mt-4 text-xl md:text-2xl">Include the Lifted Load, Not Only the Hook</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          A hook-height target is not the same as the clearance needed for the load. The
+          lifting arrangement may include a hook block, sling set, spreader beam, lifting beam,
+          shackles, and the vertical dimension of the load itself. Long loads can also tilt or
+          swing if the centre of gravity is not controlled.
+        </p>
+        <p>
+          For example, lifting a 2.5&nbsp;m high machine frame onto a 1.0&nbsp;m plinth
+          requires more than 3.5&nbsp;m of hook travel. The rigging assembly above the load and
+          the clearance required to manoeuvre it must also be included. If the load needs to
+          pass over another machine, rack, or vehicle, assess the full travel route rather than
+          only the final set-down point.
+        </p>
+        <p class="font-medium text-ink">
+          This is where an operational review prevents expensive assumptions. The highest lift
+          may not occur at the centre of the bay. It may be near a loading door, beneath a
+          lower roof truss, or beside an overhead service crossing.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       CLEARANCES
+       ========================================================== -->
+  <section class="border-y border-line bg-surface py-16 md:py-20" aria-labelledby="clearance-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">Not spare space</p>
+        <h2 id="clearance-heading" class="mt-4 text-xl md:text-2xl">Clearances Are an Engineering Requirement, Not Spare Space</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          Adequate clearance protects the crane, building, and people working below. The crane
+          must not contact roof steel or fixed services during normal operation, under expected
+          deflection, or where tolerances accumulate. The required gap should be established
+          against the applicable crane design standard, building conditions, manufacturer
+          requirements, and local project specifications.
+        </p>
+        <p class="font-medium text-ink">
+          Do not use clearance allowance as a convenient way to recover hook height. A crane
+          that operates too close to obstructions creates a collision risk and complicates
+          inspection, maintenance, and future modifications. In hot, dusty, and high-use
+          industrial environments, practical access for brakes, limit switches, festoon systems,
+          busbars, and hoist components also matters.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       THE RUNWAY
+       ========================================================== -->
+  <section class="bg-white py-16 md:py-20" aria-labelledby="runway-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">Measure, do not assume</p>
+        <h2 id="runway-heading" class="mt-4 text-xl md:text-2xl">Check the Runway Before Finalising the Calculation</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          The runway rail elevation is a major part of headroom planning. Raising the rails can
+          increase hook height, but it changes the loads applied to columns, brackets, runway
+          beams, and foundations. The building structure must be checked for vertical wheel
+          loads, lateral loads, surge forces, and deflection criteria.
+        </p>
+        <p>
+          In an existing facility, measure rather than rely on old drawings. Record rail top
+          level, floor level, roof restrictions, bracing, doors, suspended services, and changes
+          along the full runway length. A laser survey is particularly useful where floors have
+          been resurfaced, runways have settled, or building extensions have introduced
+          different steel levels.
+        </p>
+        <p class="font-medium text-ink">
+          The crane span and runway alignment should be reviewed at the same time. Poor rail
+          alignment can affect wheel loading and travel performance, while a runway designed
+          without considering crane geometry can create access and approach limitations at the
+          ends of the bay.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       COMMON ERRORS
+       ========================================================== -->
+  <section class="border-y border-line bg-surface py-16 md:py-20" aria-labelledby="errors-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">Where height gets lost</p>
+        <h2 id="errors-heading" class="mt-4 text-xl md:text-2xl">Common Calculation Errors That Reduce Usable Lifting Height</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          Headroom problems usually come from an incomplete survey or an incomplete scope. The
+          most common errors are using roof height instead of the lowest obstruction, treating
+          catalogue dimensions as final, ignoring the hook block and rigging, and assuming the
+          required lift is the same everywhere in the bay.
+        </p>
+        <p>
+          Other recurring issues include selecting capacity before
+          <a href="/insights/fem-duty-classification-explained/" class="link-underline font-semibold">defining duty cycle</a>,
+          overlooking future service routes, and failing to allow for crane deflection and
+          installation tolerances. A 10-tonne crane used occasionally for maintenance has
+          different equipment and structural implications from a 10-tonne crane making repeated
+          production lifts every shift.
+        </p>
+        <p class="font-medium text-ink">
+          For refurbishment projects, the calculation should also consider the condition of the
+          existing crane and runway. Modernising a hoist may improve reliability or provide
+          better lifting speed, but it can alter dimensions, wheel loads, electrical
+          arrangements, and safe operating limits.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       TURN DIMENSIONS INTO A SPECIFICATION
+       ========================================================== -->
+  <section class="bg-white py-16 md:py-20" aria-labelledby="spec-heading">
+    <div class="container-x">
+      <div class="reveal max-w-3xl">
+        <p class="eyebrow">Next step</p>
+        <h2 id="spec-heading" class="mt-4 text-xl md:text-2xl">Turn Site Dimensions Into a Workable Crane Specification</h2>
+      </div>
+
+      <div class="reveal prose-measure mt-8 space-y-5 text-base leading-relaxed text-steel-strong">
+        <p>
+          Before requesting a quotation, prepare the required capacity, span, runway length,
+          finished floor-to-lowest-obstruction dimension, required hook height, load dimensions,
+          lifting frequency, and the location of restricted areas. Include the material being
+          handled and whether the lift uses standard hooks, spreader beams, grabs, magnets, or
+          other below-the-hook equipment.
+        </p>
+        <p>
+          Aerolift reviews these details as one engineering package: crane type, hoist
+          configuration, runway interface, duty cycle,
+          <a href="/services/crane-installation/" class="link-underline font-semibold">installation</a>
+          conditions, and service access. This helps prevent a common procurement failure
+          &mdash; buying equipment that fits the price schedule but not the building or the
+          work.
+        </p>
+        <p class="font-medium text-ink">
+          The useful result of a headroom calculation is not simply a number on a drawing. It
+          is confidence that the crane will place the real load where production needs it, with
+          safe clearance above and a practical route for maintenance below. Submit the bay
+          dimensions, required capacity, and lifting frequency before the structure is
+          committed; that is the point where a small design decision can protect years of
+          uptime.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       RELATED READING
+       Reciprocal with both the hoist article (hook height is its blind spot)
+       and the modernization article (a retrofit alters the envelope).
+       ========================================================== -->
+  <section class="border-t border-line bg-surface py-14 md:py-16" aria-labelledby="related-heading">
+    <div class="container-x">
+      <h2 id="related-heading" class="text-xl md:text-2xl">Related Reading</h2>
+      <ul class="mt-6 grid gap-4 sm:grid-cols-2">
+        <li class="reveal card p-6">
+          <h3 class="text-lg text-primary"><a href="/insights/choosing-10-ton-wire-rope-hoist/" class="link-underline">Choosing a 10 Ton Wire Rope Hoist for Your Bay</a></h3>
+          <p class="mt-2 text-sm leading-relaxed text-steel-strong">Why two hoists with the same safe working load are not interchangeable once duty, reeving and hook height are counted.</p>
+        </li>
+        <li class="reveal card p-6">
+          <h3 class="text-lg text-primary"><a href="/insights/crane-modernization-versus-replacement/" class="link-underline">Crane Modernization Versus Replacement Decisions</a></h3>
+          <p class="mt-2 text-sm leading-relaxed text-steel-strong">When a sound structure justifies a retrofit, and when the duty has moved beyond what the crane was designed for.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- @include lifecycle-band -->
+
+</main>
+
+<!-- @include footer -->
+
+</body>
+</html>
