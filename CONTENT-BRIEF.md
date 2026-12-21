@@ -149,16 +149,19 @@ generic is its ceiling. These answers are what would make it specific:
 Where an answer is "it depends", that is publishable. Where it is "I think so",
 it is not — the same rule as section 3.
 
-**Update 2026-12-21 — the site now contradicts itself on response time.** The
-owner-supplied article `/insights/choosing-10-ton-wire-rope-hoist/` closes by
-offering "an engineer-backed specification and price within 24 hours". It was
-published as written, because it is the owner's own statement. But it is the
-only response-time commitment anywhere on the site, and the four service pages
-still deliberately make none. One of the two has to move: either 24 hours is a
-real quotation turnaround and belongs on the service pages and the quote form,
-or it comes out of that article. Note it is a *quotation* turnaround, which is
-not the same promise as the breakdown attendance time the first row above asks
-for; both are still unanswered.
+**Update 2026-12-21 — do not confuse these two figures.** The *quotation*
+turnaround of 24 hours is confirmed by the owner and was already stated
+site-wide before the insights articles existed: home page, `/contact/`,
+`/about/`, `/products/` and all four product pages, `/services/`, the AMC page,
+the 404 page and four meta descriptions, plus the CTA label "Get a Quote in 24
+Hours". `/insights/choosing-10-ton-wire-rope-hoist/` repeats it. Nothing is
+outstanding there.
+
+The first row of the table above is a different promise: how long until an
+engineer physically attends a stopped bay. That has never been supplied, and
+24 hours is not the answer to it. Do not let the quotation figure migrate onto
+`/services/emergency-breakdown-repair/`; a quotation turnaround presented as a
+call-out time would be a safety-adjacent claim nobody has made.
 
 ---
 
