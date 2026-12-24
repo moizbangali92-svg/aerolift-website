@@ -195,13 +195,17 @@ Added 2026-12-24, after publishing `/insights/emergency-crane-repair-uae/` and
 publishing; it needs a decision rather than a fact, and the decision is the
 owner's.
 
-**The emergency article and the emergency service page now share a heading
-word for word.** `/insights/emergency-crane-repair-uae/` closes with an H2
-reading "What to Have Ready When You Call". So does
-`/services/emergency-breakdown-repair/`, and the two sections cover the same
-ground: make, capacity, what the crane was doing, whether a load is suspended,
-the fault code. The article was published as the owner supplied it rather than
-silently retitled.
+**The duplicate heading is resolved.** As supplied,
+`/insights/emergency-crane-repair-uae/` closed with an H2 reading "What to
+Have Ready When You Call" — byte-identical to an H2 on
+`/services/emergency-breakdown-repair/`, covering the same ground: make,
+capacity, what the crane was doing, whether a load is suspended, the fault
+code. On the owner's instruction, 2026-12-24, the article's heading was
+changed to "Before the Technician Arrives", taken from that section's own
+opening sentence. No paragraph was altered. **The service page keeps the
+original heading** and should stay the page that ranks for the transactional
+query; do not retitle the article back, and do not move the original heading
+off the service page.
 
 **Three pages now cover crane maintenance.**
 `/services/annual-maintenance-contract/` sells the contract,
@@ -213,18 +217,17 @@ query between them instead of one ranking well.
 
 The split is defensible as it stands — a service page is written for someone
 ready to call, an article for someone still working out what is wrong — and
-the articles do link to the service pages. Three things would make it safer,
-in rough order of effort:
+the articles do link to the service pages. Two options remain open, neither
+urgent:
 
-1. Retitle the article's closing section so it does not duplicate the service
-   page heading word for word. One line, and the only change that needs no
-   further judgement.
+1. ~~Retitle the article's closing section.~~ **Done 2026-12-24.**
 2. Link from each service page to its matching article. No service page
    currently links to any insights article, so this would be a new pattern,
    but it is the clearest signal of which page is meant to rank for the
-   transactional query.
-3. Leave it and watch. If the two emergency pages start trading positions in
-   Search Console for the same query, act then rather than now.
+   transactional query. Not done — it changes four service pages, and the
+   owner has not asked for it.
+3. Leave the maintenance overlap and watch. If the three maintenance pages, or
+   the two emergency pages, start trading positions in Search Console for the
+   same query, act then rather than now.
 
-None of this is urgent, and none of it should be done by guessing at the
-owner's preference.
+Neither remaining item should be done by guessing at the owner's preference.
