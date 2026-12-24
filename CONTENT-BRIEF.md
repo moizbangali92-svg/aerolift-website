@@ -185,3 +185,46 @@ call-out time would be a safety-adjacent claim nobody has made.
 
 The off-site listing targets these unblock, with the submission order and the
 rule about one byte-identical address everywhere, are in `BACKLINKS.md`.
+
+---
+
+## 6. Article and service-page overlap — an editorial call, not a blocked fact
+
+Added 2026-12-24, after publishing `/insights/emergency-crane-repair-uae/` and
+`/insights/preventive-overhead-crane-maintenance/`. Nothing here blocks
+publishing; it needs a decision rather than a fact, and the decision is the
+owner's.
+
+**The emergency article and the emergency service page now share a heading
+word for word.** `/insights/emergency-crane-repair-uae/` closes with an H2
+reading "What to Have Ready When You Call". So does
+`/services/emergency-breakdown-repair/`, and the two sections cover the same
+ground: make, capacity, what the crane was doing, whether a load is suspended,
+the fault code. The article was published as the owner supplied it rather than
+silently retitled.
+
+**Three pages now cover crane maintenance.**
+`/services/annual-maintenance-contract/` sells the contract,
+`/insights/what-an-amc-should-cover/` explains how to read one, and
+`/insights/preventive-overhead-crane-maintenance/` explains the underlying
+work. They are distinguishable to a reader. Whether a search engine
+distinguishes them is less certain, and the risk is that they split the same
+query between them instead of one ranking well.
+
+The split is defensible as it stands — a service page is written for someone
+ready to call, an article for someone still working out what is wrong — and
+the articles do link to the service pages. Three things would make it safer,
+in rough order of effort:
+
+1. Retitle the article's closing section so it does not duplicate the service
+   page heading word for word. One line, and the only change that needs no
+   further judgement.
+2. Link from each service page to its matching article. No service page
+   currently links to any insights article, so this would be a new pattern,
+   but it is the clearest signal of which page is meant to rank for the
+   transactional query.
+3. Leave it and watch. If the two emergency pages start trading positions in
+   Search Console for the same query, act then rather than now.
+
+None of this is urgent, and none of it should be done by guessing at the
+owner's preference.

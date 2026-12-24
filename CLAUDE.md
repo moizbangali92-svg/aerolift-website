@@ -105,8 +105,12 @@ they should fail.
   inline script at the top of every `<head>`. Change that line — even its
   whitespace — and it is blocked with no error: the `no-js` class survives,
   `.js-only` controls stay hidden and scroll reveals never fire. Any new inline
-  script or third-party embed is blocked the same way. Recompute with
-  `printf "%s" "<the exact line>" | openssl dgst -sha256 -binary | openssl base64`.
+  script or third-party embed is blocked the same way. The hash covers the
+  script **body only**, not the surrounding `<script>` tags — hashing the whole
+  line gives a different value, and writing that into `_headers` breaks every
+  page. Recompute with
+  `printf "%s" "document.documentElement.classList.remove('no-js');" | openssl dgst -sha256 -binary | openssl base64`,
+  which should give `tuKyZn/3ycw/MNMDii/kvSPrelo6SCsJSecqb1n2neg=` as it stands.
 - **Image pipeline side effects**, above.
 
 The sitemap guard, by contrast, fails loudly and on purpose. Leave it that way.
