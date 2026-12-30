@@ -89,6 +89,14 @@ equipment it was never derived from; the failure mode is a dropped load. Figures
 belong here, sourced from Aerolift's engineers, with each claim carrying its
 source in the visible text (section 3c).
 
+**The field version of 3a and 3b is `QUESTIONS-FOR-ENGINEERS.md`.** Same
+questions, written to be handed to an engineer and answered rather than read by
+a developer: each one has a space for the answer and a space for the source,
+and it states up front that "it varies", "I don't know" and "we can't do that"
+are all acceptable answers. It also carries the section 4 service-page facts,
+since the same meeting can capture them. Keep the two files in step — if a
+question changes here, change it there.
+
 ### 3a. Questions for the engineers — crane load testing
 
 1. **Which authority requires load testing of overhead cranes, and does it
