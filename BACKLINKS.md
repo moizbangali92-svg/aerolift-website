@@ -62,6 +62,43 @@ These cost nothing and are worth more than the entire directory list below.
    is live somewhere off-site. Find where and correct or remove it, or it will
    keep seeding bad citations.
 
+   *Checked again 2026-12-30: a direct search for the number in quotes returns
+   nothing — no directory, no listing, no cached page. Either it has already
+   been purged, or it survives only where search does not index. It is not
+   worth more time until something surfaces it; treat it as dormant rather than
+   urgent, and watch for it on any listing created from section 1.*
+
+4. **Settle the name collision — added 2026-12-30, and the most concrete
+   evidence on this page that the NAP work is urgent rather than tidy-up.**
+
+   There is a second Dubai company trading as Aerolift: **Aero Lift Machinery
+   L.L.C.**, at **aerolift.ae** — equipment rental, manlifts, scissor lifts,
+   mobile cranes, forklifts and generators, #212 Makateb Building, Port Saeed,
+   04 252 5099. Adjacent industry, same city, and it holds the shorter domain.
+
+   Search engines are already blending the two. A search for this company
+   returns a profile carrying Aerolift L.L.C.'s products and its correct mobile
+   number **+971 55 702 9550**, alongside an **Al Quoz** address and
+   **"equipment rentals"** as a service. Neither is true of this company: the
+   address is Dubai Investment Park, and the words "rental", "hire" and "Al
+   Quoz" appear nowhere in this repository. The Al Quoz line also showed up in
+   an earlier check, together with the retired Wix URLs `/about-us` and
+   `/contact-us`, so part of it is a stale index — but a rental service is not
+   something this site has ever claimed, and the other Aerolift does exactly
+   that.
+
+   This is what inconsistent and absent citations produce. With no authoritative
+   third-party listing for Aerolift L.L.C. anywhere, search engines are
+   assembling an identity for it from whatever is nearby, and what is nearby is
+   a company with a similar name in a similar trade. The fix is section 1 —
+   one byte-identical name, address and phone, published in enough places to
+   be unambiguous. There is nothing clever to do instead.
+
+   What this does **not** warrant: contacting the other company, filing a
+   complaint, or anything targeting them. They have the better claim to the
+   `.ae` domain and no obligation to anyone. The work is making this company's
+   own data unambiguous.
+
 ## 3. Earned links, ranked by actual value
 
 ### 3a. Manufacturer / principal distributor pages — highest value available
