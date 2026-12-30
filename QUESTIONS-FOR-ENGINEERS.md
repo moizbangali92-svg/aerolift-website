@@ -29,8 +29,8 @@ rather than being filled in from competitor websites.
   free zone and a municipality, say so and we publish the variation.
 - **"I don't know."** Leave it blank. The section gets cut rather than guessed
   at. A short page that is right beats a long page that is not.
-- **"We can't do that."** See question 11 especially. If the honest answer
-  limits what Aerolift is allowed to sell, that is the answer we publish.
+- **"We can't do that."** Questions 8 and 13 may land there. If the rule limits
+  what Aerolift can carry out itself, that is simply what the page says.
 
 What is **not** acceptable is "I think so" or "it's usually around". If you are
 not sure, say you are not sure — that is answer 2.
@@ -149,14 +149,12 @@ people without being able to say why is worse than one that stays quiet.*
 
 > Answer:
 
-### Q8. **The crux — may the company that installed or currently maintains a crane also perform its statutory inspection?**
+### Q8. May the company that installed or currently maintains a crane also perform its statutory inspection?
 
-*This single answer decides two things: what the reader is obliged to do, and
-what Aerolift is permitted to do for an existing AMC customer. If the answer is
-no, say no. We publish that, and the page tells AMC customers plainly that
-their quarterly visit is not the statutory inspection and they need someone
-else for it. That is a better page than one that blurs it, and it is the
-sentence readers will remember.*
+*This answer shapes the page more than any other, because it decides what the
+reader has to arrange and who they can arrange it with. Whatever the rule turns
+out to be, a clear statement of it is more use to someone making a compliance
+decision than a page that leaves the point open.*
 
 > Answer:
 >
@@ -195,17 +193,17 @@ sentence on the page.*
 >
 > How you know:
 
-### Q13. Given your answer to Q8 — what can Aerolift do for a customer whose crane it already maintains, and what must be referred elsewhere?
+### Q13. Given your answer to Q8 — what can Aerolift do for a customer whose crane it already maintains, and what would be referred elsewhere?
 
-*If there are cranes Aerolift cannot independently inspect, the page will say
-so. Being the supplier that tells customers where its own limits are is worth
-more than the work it costs.*
+*So the page can set out what Aerolift covers and where a customer would go for
+anything outside it. If the two turn out to be the same thing, that is a
+simpler answer and a shorter page.*
 
 > Answer:
 
 ---
 
-## Part C — Four more, while everyone is in the room
+## Part C — Five more, while everyone is in the room
 
 Not regulatory. These have been outstanding since the service pages were
 expanded in December, and the same people can answer them. Each one turns a
