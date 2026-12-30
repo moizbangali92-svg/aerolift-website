@@ -68,6 +68,27 @@ not started.
 > behind. Where an answer is "it depends", that is a publishable answer; where it
 > is "I think so", it is not.
 
+**Update 2026-12-30 — two new articles touch this ground and unblock nothing.**
+`/insights/hoist-load-testing/` and `/insights/how-to-test-crane-brakes/` were
+published that day from owner-supplied copy. Both are written carefully around
+the gap rather than into it: the load-testing article states plainly that
+"there is no responsible one-size-fits-all percentage to apply to every hoist",
+and the brake article refuses to give an air gap, a hold time or a stopping
+distance, deferring each to the manufacturer's permitted values.
+
+Neither answers a single question below. No authority is named, no interval is
+given, no proof load as a percentage of SWL, no certificate validity, no
+competency requirement, no consequence of not testing. **The two scaffolds stay
+parked.** If anyone later assumes the subject is covered because two
+load-related articles are live, it is not: those pages explain how a test works,
+these answer whether the law requires one of you and when.
+
+Do not resolve the gap by adding a figure to the published articles. A
+percentage or an interval on a general article is applied by readers to
+equipment it was never derived from; the failure mode is a dropped load. Figures
+belong here, sourced from Aerolift's engineers, with each claim carrying its
+source in the visible text (section 3c).
+
 ### 3a. Questions for the engineers — crane load testing
 
 1. **Which authority requires load testing of overhead cranes, and does it
@@ -206,6 +227,31 @@ opening sentence. No paragraph was altered. **The service page keeps the
 original heading** and should stay the page that ranks for the transactional
 query; do not retitle the article back, and do not move the original heading
 off the service page.
+
+**Update 2026-12-30 — the overlap widened.**
+`/insights/crane-uptime-improvement/` was published six days after the two
+articles below, and restates a good deal of both. "Maintenance must follow duty,
+not the calendar alone" repeats the preventive article's "Set the Maintenance
+Interval by Duty, Not Habit", down to the same example of a lightly used jib
+crane against a production-critical double-girder EOT. "Critical spares reduce
+the real cost of response time" repeats the emergency article's "Parts
+Availability Is Part of Response Time", including the same argument that
+response time is only half of recovery. Its electrical and service-data sections
+overlap the preventive article too.
+
+It was published as supplied. The framing is genuinely different — this one
+addresses someone managing availability as a number, the others someone
+maintaining or repairing a crane — but that is now five live pages circling the
+same subject, and three of them were written within a week.
+
+**This is worth a decision before the next article, not after.** The insights
+section is at twenty articles. The useful question is no longer "is this one
+good", it is "what is still missing". On the evidence of the repository, the
+genuinely uncovered subjects are the two parked regulatory pages (section 3),
+the MT-series model pages (section 1), and anything built on facts only the
+owner holds — real project references, real client sectors, real lead times.
+More general articles on maintenance, repair and uptime will mostly compete with
+what is already published.
 
 **Three pages now cover crane maintenance.**
 `/services/annual-maintenance-contract/` sells the contract,
