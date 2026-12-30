@@ -9,6 +9,14 @@ The owner supplies finished articles on a roughly daily cadence. Most sessions
 here will be publishing one. That procedure is below, because each session
 starts with no memory of the last.
 
+**Before publishing another one, read `EDITORIAL-PLAN.md`.** Twenty articles are
+live and the subject matter has started repeating — one section in six is a
+version of one of two points. That file says which subjects are saturated, which
+five are genuinely uncovered, and which blocked pages are worth more than any of
+them. If a supplied article lands on a saturated subject, publish it as supplied
+and say so, rather than quietly adding a nineteenth variation on "plan the
+maintenance before the crane enters service".
+
 ## Publishing an article the owner supplied
 
 The owner sends finished copy (markdown or plain text). It is content to

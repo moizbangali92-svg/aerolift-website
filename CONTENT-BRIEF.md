@@ -246,12 +246,14 @@ same subject, and three of them were written within a week.
 
 **This is worth a decision before the next article, not after.** The insights
 section is at twenty articles. The useful question is no longer "is this one
-good", it is "what is still missing". On the evidence of the repository, the
-genuinely uncovered subjects are the two parked regulatory pages (section 3),
-the MT-series model pages (section 1), and anything built on facts only the
-owner holds — real project references, real client sectors, real lead times.
-More general articles on maintenance, repair and uptime will mostly compete with
-what is already published.
+good", it is "what is still missing".
+
+That audit was done on 2026-12-30 and lives in **`EDITORIAL-PLAN.md`**: which
+subjects are saturated and why, the five uncovered subjects that need no fact
+the owner has not already published, and the blocked pages that are worth more
+than all five. In short — the two parked regulatory pages (section 3 above) are
+the highest-value writing left on this site, and more general articles on
+maintenance, repair and uptime will mostly compete with what is already live.
 
 **Three pages now cover crane maintenance.**
 `/services/annual-maintenance-contract/` sells the contract,
